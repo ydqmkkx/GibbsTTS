@@ -7,7 +7,7 @@ Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Fl
 (🎉 The paper has been accepted by NeurIPS 2026 🎉) 
 
 <a href='https://arxiv.org/abs/2605.09386'><img src='https://img.shields.io/badge/arXiv-2605.09386-red'></a>
-<a href='https://ydqmkkx.github.io/GibbsTTSProject/'><img src='https://img.shields.io/badge/Demo-blue'></a>
+<a href='https://ydqmkkx.github.io/GibbsTTSProject/'><img src='https://img.shields.io/badge/ProjectPage-blue'></a>
 <a href='https://huggingface.co/spaces/ydqmkkx/GibbsTTS'>
   <img src='https://img.shields.io/badge/🤗%20Interactive%20Demo-Hugging%20Face-yellow'>
 </a>
@@ -104,6 +104,9 @@ target_lang = "ja"
 audio = model.synthesize(prompt_audio=prompt_audio, prompt_text=prompt_text, target_text=target_text, prompt_lang=prompt_lang, target_lang=target_lang)
 sf.write(f'ja.wav', audio, 24000, 'PCM_24')
 ```
+
+## Data preprocessing
+The [Emilia preprocessing guide](preprocess/README.md) explains how we labeled English, Mandarin, and code-switched speech, filtered transcript errors, and sharded the data for pretraining. It also includes a small example you can run.
 
 ## Kinetic-optimal scheduler
 The proposed numerical kinetic-optimal scheduler is demonstrated in `Num_KO.ipynb`. \
