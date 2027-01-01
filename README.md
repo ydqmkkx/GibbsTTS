@@ -15,6 +15,11 @@ Kinetic-Optimal Scheduling with Moment Correction for Metric-Induced Discrete Fl
 Contact: I am currently seeking full-time positions in speech, audio, or multimodal generative modeling.
 If you are interested in this work, please feel free to visit my [homepage](https://ydqmkkx.github.io/) for more information.
 
+## News
+- **[GibbsTTS-Tiny](https://github.com/ydqmkkx/GibbsTTS-Tiny)** is released! \
+  I trained a 58M-parameter zero-shot TTS model from scratch on my laptop 
+  (NVIDIA GeForce RTX 4060 Laptop GPU, 8 GB VRAM) within 1 day, using LibriTTS clean subsets.
+
 ## Overview
 1. The released 0.4B checkpoint was trained on the [Emilia](https://huggingface.co/datasets/amphion/Emilia-Dataset)-EN/ZH, for about 46 hours using 32 NVIDIA H100 GPUs. \
 The Japanese LoRA checkpoint was fine-tuned on the Emilia-JA and Emilia-[Yodas](https://huggingface.co/datasets/espnet/yodas)-JA, for about 70 mins using 32 GPUs. \
